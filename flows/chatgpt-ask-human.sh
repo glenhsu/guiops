@@ -3,7 +3,7 @@
 #
 # 用法:
 #   ./chatgpt-ask-human.sh "問題文字"
-#   前置: Chrome 已開、已切到目標 profile（WADE）、螢幕已喚醒、使用者在前方观看。
+#   前置: Chrome 已開、已切到目標 profile（已登入帳號）、螢幕已喚醒、使用者在前方观看。
 #
 # 座標前置條件（Retina 2x 換算）:
 #   截圖 2940x1912 px = 螢幕 1470x956 pt；cliclick 座標 = 截圖像素 ÷ 2。

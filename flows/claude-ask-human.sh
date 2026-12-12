@@ -2,7 +2,7 @@
 # claude-ask-human.sh — 人式路徑問 Claude（操作樹 guiops 實證配方 2026-12-12）
 # 用法: ./claude-ask-human.sh "問題1" "問題2" ...
 # 前置條件:
-#   - Chrome 已開啟且 WADE profile 登入 claude.ai（實證: 主人 · Free，Sonnet 5.5 Medium）
+#   - Chrome 已開啟且已登入帳號的 profile 登入 claude.ai（實證: Free，Sonnet 5.5 Medium）
 #   - 螢幕解析度 1470x956 邏輯點（截圖 2940x1912 @2x）；換解析度座標重測
 #   - 新對話輸入框中心 (862,550) 點位【實證，探測字元法驗證】
 #   - claude.ai/new 每題開新分頁（比續問穩——避免對話中輸入框位置漂移與迷路）

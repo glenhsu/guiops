@@ -4,7 +4,7 @@
 # 用法:
 #   ./gemini-ask-human.sh "問題文字"              # 新對話（首頁輸入框）
 #   FOLLOWUP=1 ./gemini-ask-human.sh "問題文字"   # 同分頁續問（對話中輸入框，位置較低）
-#   前置: Chrome 已開、已切到 WADE profile（Google 帳號 → Gemini 自動登入，實測身份 Glen Hsu）、
+#   前置: Chrome 已開、已切到已登入的 Google 帳號 profile（自動登入 Gemini）、
 #         螢幕已喚醒、使用者在前方。
 #
 # 座標前置條件（Retina 2x 換算，2940x1912 px = 1470x956 pt）:
