@@ -2,7 +2,7 @@
 name: guiops
 description: "操作樹：AI 像人一樣操作電腦——看→做→驗（截圖＋滑鼠鍵盤），流程按人類路徑，走通落葉。"
 version: 2.1.0
-author: glenhsu
+author: anonymous
 license: MIT
 metadata:
   hermes:
@@ -100,12 +100,12 @@ metadata:
 
 **樹葉（經驗層——只放該站專屬）**
 
-- 🍃 上 ChatGPT 查資料（人式）：點 Dock 開 Chrome → 點 profile（WADE）→ 新分頁 chatgpt.com → 照枝骨架走——【實證 2026-12-12，三題全錄】腳本：`flows/chatgpt-ask-human.sh`
+- 🍃 上 ChatGPT 查資料（人式）：點 Dock 開 Chrome → 點 profile（已登入的 Google 帳號）→ 新分頁 chatgpt.com → 照枝骨架走——【實證 2026-12-12，三題全錄】腳本：`flows/chatgpt-ask-human.sh`
   - 【收割】生成完成 → 點回覆區「複製」鈕 → pbpaste 直接進暫存檔（複製鈕座標下次實測補）
 - 🍃 上 Gemini 查資料（人式）：新分頁 gemini.google.com → 照枝骨架走——【實證 2026-12-12，三題全錄】腳本：`flows/gemini-ask-human.sh`
   - 【Gemini 專屬坑】輸入框首頁 (735,525) vs 對話中 (735,762)——x 同 y 不同，點錯 y 整個落空；續問時對話中輸入框固定底部
   - 【收割】同法：點回覆區「複製」鈕 → pbpaste 直接進暫存檔（複製鈕座標下次實測補）
-- 🍃 上 Claude 查資料（人式）：新分頁 claude.ai（登入身份「主人」·Free / Sonnet 5.5 Medium）→ 每題新分頁 claude.ai/new（第九棒同分頁續問迷路實證）→ 輸入框 (862,550)＋探測驗證 → 照枝骨架走——【實證 2026-12-12，三題全錄（第九棒 2 題＋主管接管 1 題）】腳本：`flows/claude-ask-human.sh`
+- 🍃 上 Claude 查資料（人式）：新分頁 claude.ai（已登入帳號（Free / Sonnet 5.5 Medium））→ 每題新分頁 claude.ai/new（第九棒同分頁續問迷路實證）→ 輸入框 (862,550)＋探測驗證 → 照枝骨架走——【實證 2026-12-12，三題全錄（第九棒 2 題＋主管接管 1 題）】腳本：`flows/claude-ask-human.sh`
   - 【Claude 專屬坑】生成完成判定＝輸入框恢復「Write a message...」＋回饋按鈕列出現；一句話題目收一句話回答（免捲動）
   - 【收割】回饋按鈕列裡就有「複製」（c3 截圖已目擊：複製／朗讀／讚／踩／重新生成）→ 點它 → pbpaste 直接進暫存檔
 - 🍃 上 NotebookLM 做研究（人式）：新分頁 notebook.google.com → 點「瞭解新主題」卡片（螢幕中央偏左）→ 輸入框底部中心（用百分比定位更穩：水平 ~50%、垂直 ~92.75%，點輸入框正中心文字區，不含右側「0 個來源」）→ CJK 貼上法輸入主題 → Enter → 等生成（網路研究較慢，15–60 秒不等，等到輸入框恢復可用＋回覆完成）→ 「報告與外部來源 (N)」匯入卡片出現 → 點藍色「＋匯入」匯入所有來源 → 等索引完成（AI 顯示「現在可以回覆問題了」）→ 傳送觸發訊息（如「請開始整理這六題」）才會逐題作答 → **不使用 vision_analyze 讀回覆文字**（回覆可直接複製直取）→ 點回覆區「複製」鈕（若有）→ `pbpaste > 檔案`；若無複製鈕→點回覆區聚焦 → Cmd+A → Cmd+C → `pbpaste > 檔案` → read_file 讀回，人工篩出 UI 雜訊保留報告本文（見枝層收割降級法）
