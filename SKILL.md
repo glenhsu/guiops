@@ -2,7 +2,7 @@
 name: guiops
 description: "操作樹：AI 像人一樣操作電腦——看→做→驗（截圖＋滑鼠鍵盤），流程按人類路徑，走通落葉。"
 version: 2.1.0
-author: anonymous
+author: glenhsu
 license: MIT
 keywords: [gui-automation, computer-use, screenshots, 操作樹, 人機操作映射, hermes]
 metadata:
