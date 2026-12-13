@@ -1,5 +1,7 @@
 # guiops — 操作樹 / 操作树 / Operation Tree
 
+![guiops cover](cover.jpg)
+
 ## English
 
 **This skill gives AI agents the ability to operate a computer the way a human does.** An agent's capability boundary should not be "does an API exist" but "can a human do it" — a human doesn't stop using a computer just because there's no API doc. The method: **see → do → verify** (`screencapture` + `cliclick` + `keystroke`; no CDP, no element trees, no internals). Walk the human path; when it works, write down *how*.
